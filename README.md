@@ -4,7 +4,7 @@ I study Honours Math at Waterloo. I worked on web and iOS/macOS apps at Unmodal 
 
 [Website](https://ezrasong.me/) · [Résumé](https://ezrasong.me/Ezra_Song_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/e34song/)
 
-<a href="https://ezrasong.me/">
+<a href="https://ezrasong.com/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/orca-still.png">
     <img src="assets/orca-loop.gif" alt="Feed the ASCII orca on my website" width="960">
