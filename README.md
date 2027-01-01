@@ -27,7 +27,7 @@ I study Honours Math at Waterloo. I worked on web and iOS/macOS apps at Unmodal 
   </tr>
   <tr>
     <td valign="top"><strong><a href="https://ezrasong.me/seoul.html">Mini Seoul</a></strong><br>Drive a poro around Seoul and knock on doors to see my work. <a href="https://github.com/ezrasong/ezrasong.github.io">Source</a></td>
-    <td valign="top"><strong><a href="https://github.com/ezrasong/sonolyth">Sonolyth</a></strong><br>My Android fork of Spotube, with lossless playback, synced lyrics, and playlist folders.</td>
+    <td valign="top"><strong><a href="https://github.com/ezrasong/sonolyth">Sonolyth</a></strong><br>My unofficial <a href="https://github.com/caruno-git/Revera">Revera</a> build for the vivo X300 Ultra. It uses <a href="https://github.com/ezrasong/sonolyth#why-does-it-show-up-as-spotify">Spotify’s name and Android package ID</a> so OriginOS shows playback controls on the lock screen and in Origin Island.</td>
   </tr>
 </table>
 
